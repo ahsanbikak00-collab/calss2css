@@ -1,0 +1,11 @@
+h1{color: blue; font-size: 300%; ; text-align: center; text-transform: capitalize;}
+h2{font-size: 200%; text-align: center; text-transform: capitalize; word-spacing: 10px; color: rgb(253, 54, 5)  }
+#abc{background-color: blueviolet; color: aliceblue; ;}
+input{background-color: rgb(56, 56, 63); border-color: rgb(204, 38, 16); border-right: 0cqmax; ;}
+*{background-color: rgb(245, 242, 242);}
+input:hover{background-color: sandybrown;}
+input:active{background-color: red;}
+input:focus{background-color: blue;}
+.hij{text-shadow: 5px 5px 3px rgb(253, 54, 5);}
+.tyu{text-shadow: -5px -1px 1px rgb(204, 38, 16)}
+p::first-line{font-size: 200px;}
